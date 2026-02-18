@@ -1,0 +1,51 @@
+ID_ERP,Data_Vencimento,Cliente,Valor_Esperado,Categoria,Status_ERP
+NF-1001,2026-02-21,Tech Solutions LTDA,612.55,Mensalidade,Pago
+NF-1002,2026-02-08,Padaria do João,1127.92,Licenciamento,Pago
+NF-1003,2026-02-22,Transportes Veloz,891.22,Serviços,Pago
+NF-1004,2026-02-02,Tech Solutions LTDA,921.63,Venda de Produto,Pago
+NF-1005,2026-02-17,Transportes Veloz,619.41,Venda de Produto,Pendente
+NF-1006,2026-02-23,Transportes Veloz,2387.84,Serviços,Pendente
+NF-1007,2026-02-19,Consultoria Alpha,4142.44,Licenciamento,Pendente
+NF-1008,2026-02-25,Padaria do João,3641.63,Mensalidade,Pago
+NF-1009,2026-02-09,Padaria do João,1468.91,Mensalidade,Pago
+NF-1010,2026-02-04,Tech Solutions LTDA,2209.67,Mensalidade,Pago
+NF-1011,2026-02-28,Consultoria Alpha,3216.77,Licenciamento,Pendente
+NF-1012,2026-02-24,Mercado Central,2913.03,Serviços,Pago
+NF-1013,2026-02-03,Transportes Veloz,1819.3,Frete,Pago
+NF-1014,2026-03-01,Consultoria Alpha,3098.08,Licenciamento,Pago
+NF-1015,2026-02-02,Padaria do João,3978.81,Licenciamento,Pendente
+NF-1016,2026-02-28,Padaria do João,4399.18,Serviços,Pendente
+NF-1017,2026-02-09,Mercado Central,3360.58,Mensalidade,Pago
+NF-1018,2026-02-06,Consultoria Alpha,2098.72,Mensalidade,Pago
+NF-1019,2026-02-23,Tech Solutions LTDA,3241.09,Venda de Produto,Pago
+NF-1020,2026-02-18,Padaria do João,1235.31,Serviços,Pago
+NF-1021,2026-02-09,Transportes Veloz,1488.27,Mensalidade,Pago
+NF-1022,2026-02-27,Tech Solutions LTDA,1530.72,Licenciamento,Pendente
+NF-1023,2026-02-26,Consultoria Alpha,2305.24,Licenciamento,Pago
+NF-1024,2026-02-07,Transportes Veloz,4443.65,Mensalidade,Pago
+NF-1025,2026-02-07,Mercado Central,2280.34,Serviços,Pago
+NF-1026,2026-02-05,Consultoria Alpha,1128.34,Frete,Pago
+NF-1027,2026-02-18,Consultoria Alpha,3861.56,Serviços,Pendente
+NF-1028,2026-03-01,Transportes Veloz,2297.3,Venda de Produto,Pago
+NF-1029,2026-02-05,Transportes Veloz,2720.82,Licenciamento,Pago
+NF-1030,2026-02-28,Tech Solutions LTDA,1187.79,Venda de Produto,Pendente
+NF-1031,2026-02-26,Mercado Central,3183.84,Serviços,Pago
+NF-1032,2026-02-13,Transportes Veloz,4982.55,Frete,Pendente
+NF-1033,2026-02-09,Transportes Veloz,4373.51,Licenciamento,Pendente
+NF-1034,2026-02-22,Tech Solutions LTDA,3567.7,Frete,Pago
+NF-1035,2026-02-25,Consultoria Alpha,3958.69,Mensalidade,Pago
+NF-1036,2026-02-04,Consultoria Alpha,2456.44,Serviços,Pago
+NF-1037,2026-02-01,Consultoria Alpha,4873.5,Venda de Produto,Pago
+NF-1038,2026-02-17,Tech Solutions LTDA,4417.33,Mensalidade,Pendente
+NF-1039,2026-02-27,Transportes Veloz,3240.37,Venda de Produto,Pago
+NF-1040,2026-02-12,Padaria do João,2927.21,Frete,Pago
+NF-1041,2026-02-01,Transportes Veloz,1958.7,Licenciamento,Pendente
+NF-1042,2026-02-04,Consultoria Alpha,4454.25,Mensalidade,Pago
+NF-1043,2026-02-08,Tech Solutions LTDA,1583.92,Frete,Pendente
+NF-1044,2026-02-03,Tech Solutions LTDA,3793.58,Licenciamento,Pago
+NF-1045,2026-02-25,Transportes Veloz,3946.25,Venda de Produto,Pago
+NF-1046,2026-02-22,Mercado Central,4760.82,Venda de Produto,Pago
+NF-1047,2026-02-09,Transportes Veloz,4425.95,Serviços,Pago
+NF-1048,2026-02-07,Transportes Veloz,3898.69,Venda de Produto,Pago
+NF-1049,2026-02-23,Consultoria Alpha,2295.47,Mensalidade,Pago
+NF-1050,2026-02-15,Transportes Veloz,2531.69,Venda de Produto,Pendente
